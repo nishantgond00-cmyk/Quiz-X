@@ -1,0 +1,8 @@
+
+{
+  "name": "Quiz X",
+  "description": "A professional-grade quiz application featuring 1000+ questions across GK, GS, Physics, Mathematics, and SSC. Progression-based learning with 50 levels per subject.",
+  "requestFramePermissions": [
+    "vibration"
+  ]
+}
